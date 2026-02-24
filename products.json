@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Classic Blue Denim Jacket",
+    "price": 2499,
+    "sku": "JKT-BLU-001",
+    "description": "A timeless blue denim jacket made from 100% organic cotton. Features four pockets and a comfortable slim fit.",
+    "metadata": { "category": "Apparel", "tags": ["denim", "blue", "organic"] }
+  },
+  {
+    "name": "Wireless Noise-Cancelling Headphones",
+    "price": 8999,
+    "sku": "AUD-HDP-099",
+    "description": "High-fidelity wireless headphones with active noise cancellation. 30-hour battery life.",
+    "metadata": { "category": "Electronics", "tags": ["audio", "wireless", "noise-cancelling"] }
+  }
+]
